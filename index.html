@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اسكان | منصة العقارات العربية</title>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar (shared across all pages) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">اسكان</a>
+            <button class="mobile-toggle" aria-label="القائمة"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="properties.html">العقارات</a></li>
+                <li><a href="about.html">عن اسكان</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li class="nav-btns">
+                    <a href="login.html" class="btn-outline">تسجيل الدخول</a>
+                    <a href="register.html" class="btn-primary">إنشاء حساب</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section with gradient + search -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>ابحث عن منزل أحلامك في المنصورة</h1>
+                <div class="search-bar">
+                    <input type="text" placeholder="ابحث بحي، مدينة أو اسم العقار...">
+                    <button class="btn-primary"><i class="fas fa-search"></i> بحث</button>
+                    <button class="btn-outline light">بيع عقار</button>
+                    <button class="btn-outline light">طلب الإيجار</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Cards -->
+        <section class="stats container">
+            <div class="stat-card"><span>⭐ 4.9</span> تقييم المستخدمين</div>
+            <div class="stat-card"><span>👥 +50,000</span> مستخدم نشط</div>
+            <div class="stat-card"><span>🏙</span>  مدينة المنصوره مغطاة كامله</div>
+            <div class="stat-card"><span>🏠 </span> عقار متاح</div>
+        </section>
+
+        <!-- Latest Properties -->
+        <section class="section container">
+            <h2 class="section-title">أحدث العقارات</h2>
+            <div class="property-grid">
+                <!-- Card 1 -->
+                <div class="property-card" data-url="property-details.html">
+                    <div class="card-img">
+                        <img src="imgs/تشطيب-شقق-كلاسيك.png" alt="شقة فاخرة">
+                        <button class="fav-toggle"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3>شقق في شارع قناه السويس</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> النصوره </p>
+                        <p class="price">8000 جنيه</p>
+                        <div class="features"><span>3 غرف</span><span>1 حمام</span><span>100 م²</span></div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="property-card" data-url="property-details.html">
+                    <div class="card-img">
+                        <img src="imgs/3-1.jpg.webp" alt="فيلا مودرن">
+                        <button class="fav-toggle"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3>شقق في المشايه السفليه  </h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> المنصوره </p>
+                        <p class="price">18000 جنيه</p>
+                        <div class="features"><span>3 غرف</span><span>1 حمام</span><span>350 م²</span></div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="property-card" data-url="property-details.html">
+                    <div class="card-img">
+                        <img src="imgs/1.jpeg" alt="شقة فاخرة">
+                        <button class="fav-toggle"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3>شقة فاخرة في توريل</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> المنصوره </p>
+                        <p class="price">9000 جنيه</p>
+                        <div class="features"><span>2 غرف</span><span>1 حمام</span><span>90 م²</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn"><a href="properties.html" class="btn-primary">استعراض جميع العقارات في المنصوره</a></div>
+        </section>
+
+        <!-- Browse by Type -->
+        <section class="section container">
+            <h2 class="section-title">تصفح حسب النوع</h2>
+            <div class="type-grid">
+                <div class="type-card"><i class="fas fa-building"></i><h4>شقق مفروشه</h4></div>
+                <div class="type-card"><i class="fas fa-warehouse"></i><h4>غرف</h4></div>
+                <div class="type-card"><i class="fas fa-store"></i><h4> سكن طلاب</h4></div>
+                <div class="type-card"><i class="fas fa-tree"></i><h4>شقق</h4></div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>هل تريد بيع أو تأجير عقارك؟</h2>
+                <a href="add-property.html" class="btn-primary light">أضف عقارك الآن مجاناً</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>روابط سريعة</h4>
+                <ul><li><a href="index.html">الرئيسية</a></li><li><a href="properties.html">العقارات</a></li><li><a href="about.html">عن اسكان</a></li></ul>
+            </div>
+            <div>
+                <h4>تواصل معنا</h4>
+                <ul><li><i class="fas fa-phone"></i> +966 123 4567</li><li><i class="fas fa-envelope"></i> info@eskan.sa</li></ul>
+            </div>
+            <div>
+                <h4>معلومات المنصة</h4>
+                <ul><li><a href="#">الشروط والأحكام</a></li><li><a href="#">سياسة الخصوصية</a></li></ul>
+            </div>
+            <div>
+                <h4>النشرة البريدية</h4>
+                <form class="newsletter"><input type="email" placeholder="بريدك الإلكتروني"><button class="btn-primary"><i class="fas fa-paper-plane"></i></button></form>
+            </div>
+        </div>
+        <div class="copyright">© 2025 اسكان - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <!-- Page-specific content would be separate files; we include hidden examples for other pages -->
+    <!-- Hidden structure for multi-page demonstration (in real project separate HTML) -->
+    <div style="display: none;"> 
+        <!-- property-details.html block (just structure) -->
+        <section class="container property-details-demo"></section>
+        <!-- login.html -->
+        <div class="auth-card"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

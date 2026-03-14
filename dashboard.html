@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - اسكان</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">اسكان</a>
+            <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="properties.html">العقارات</a></li>
+                <li><a href="about.html">عن اسكان</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li class="nav-btns">
+                    <a href="login.html" class="btn-outline">تسجيل الدخول</a>
+                    <a href="register.html" class="btn-primary">إنشاء حساب</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container dashboard">
+        <div class="dashboard-header">
+            <h1 class="page-title">مرحباً بك في لوحة التحكم</h1>
+            <a href="add-property.html" class="btn-primary"><i class="fas fa-plus"></i> إضافة عقار جديد</a>
+        </div>
+
+        <!-- بطاقات الإحصائيات -->
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <i class="fas fa-eye stat-icon"></i>
+                <div class="stat-info">
+                    <span class="stat-value">12,345</span>
+                    <span class="stat-label">إجمالي المشاهدات</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-envelope stat-icon"></i>
+                <div class="stat-info">
+                    <span class="stat-value">28</span>
+                    <span class="stat-label">الرسائل الواردة</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-building stat-icon"></i>
+                <div class="stat-info">
+                    <span class="stat-value">15</span>
+                    <span class="stat-label">عدد العقارات</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- إدارة العقارات -->
+        <section class="dashboard-section">
+            <h2 class="section-title">عقاراتي</h2>
+            
+            <div class="property-management">
+                <!-- عقار 1 -->
+                <div class="property-item">
+                    <img src="https://placehold.co/120x80/2F80ED/white?text=عقار1" alt="صورة العقار">
+                    <div class="property-info">
+                        <h3>شقة فاخرة في المنصورة</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> المنصورة، حي الجامعة</p>
+                        <p class="price">850,000 ج.م</p>
+                    </div>
+                    <div class="property-actions">
+                        <button class="btn-outline edit-property"><i class="fas fa-edit"></i> تعديل</button>
+                        <button class="btn-outline delete-property"><i class="fas fa-trash"></i> حذف</button>
+                    </div>
+                </div>
+
+                <!-- عقار 2 -->
+                <div class="property-item">
+                    <img src="https://placehold.co/120x80/56CCF2/white?text=عقار2" alt="صورة العقار">
+                    <div class="property-info">
+                        <h3>فيلا مودرن بجدة</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> جدة، حي النزهة</p>
+                        <p class="price">2,500,000 ريال</p>
+                    </div>
+                    <div class="property-actions">
+                        <button class="btn-outline edit-property"><i class="fas fa-edit"></i> تعديل</button>
+                        <button class="btn-outline delete-property"><i class="fas fa-trash"></i> حذف</button>
+                    </div>
+                </div>
+
+                <!-- عقار 3 -->
+                <div class="property-item">
+                    <img src="https://placehold.co/120x80/2F80ED/white?text=عقار3" alt="صورة العقار">
+                    <div class="property-info">
+                        <h3>محل تجاري في دبي</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> دبي، ديرة</p>
+                        <p class="price">950,000 درهم</p>
+                    </div>
+                    <div class="property-actions">
+                        <button class="btn-outline edit-property"><i class="fas fa-edit"></i> تعديل</button>
+                        <button class="btn-outline delete-property"><i class="fas fa-trash"></i> حذف</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- إضافة سريعة -->
+        <div class="quick-add">
+            <p>هل تريد إضافة عقار جديد؟</p>
+            <a href="add-property.html" class="btn-primary"><i class="fas fa-plus-circle"></i> إضافة عقار جديد</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="properties.html">العقارات</a></li>
+                    <li><a href="about.html">عن اسكان</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +966 123 4567</li>
+                    <li><i class="fas fa-envelope"></i> info@eskan.sa</li>
+                </ul>
+            </div>
+            <div>
+                <h4>معلومات المنصة</h4>
+                <ul>
+                    <li><a href="#">الشروط والأحكام</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>النشرة البريدية</h4>
+                <form class="newsletter">
+                    <input type="email" placeholder="بريدك الإلكتروني">
+                    <button class="btn-primary"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">© 2025 اسكان - جميع الحقوق محفوظة</div>

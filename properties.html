@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العقارات - اسكان</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">اسكان</a>
+            <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="properties.html" class="active">العقارات</a></li>
+                <li><a href="about.html">عن اسكان</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li class="nav-btns">
+                    <a href="login.html" class="btn-outline">تسجيل الدخول</a>
+                    <a href="register.html" class="btn-primary">إنشاء حساب</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- شريط البحث المتقدم -->
+        <section class="hero" style="padding: 60px 0;">
+            <div class="container">
+                <h1 style="font-size: 2.2rem; margin-bottom: 30px;">ابحث عن عقارك المناسب</h1>
+                <div class="search-bar">
+                    <input type="text" placeholder="ابحث بالكلمة الرئيسية...">
+                    <select class="form-control" style="flex: 1; border-radius: 50px;">
+                        <option>المنصوره </option>
+                        <option>طلخا</option>
+                        <option>توريل</option>
+                        <option>حي الجامعه</option>
+                        <option>قناه السويس</option>
+                    </select>
+                    <select class="form-control" style="flex: 1; border-radius: 50px;">
+                        <option>نوع العقار</option>
+                        <option>شقة</option>
+                        <option>غرفه</option>
+                        <option>محل تجاري</option>
+                        <option>سكن طلاب</option>
+                    </select>
+                    <button class="btn-primary"><i class="fas fa-search"></i> بحث</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- قائمة العقارات -->
+        <section class="section container">
+            <div class="properties-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                <h2 class="section-title" style="margin-bottom: 0;">جميع العقارات</h2>
+                <select class="form-control" style="width: 200px;">
+                    <option>ترتيب حسب: الأحدث</option>
+                    <option>السعر: الأقل أولاً</option>
+                    <option>السعر: الأعلى أولاً</option>
+                    <option>المساحة: الأكبر</option>
+                </select>
+            </div>
+
+            <div class="property-grid">
+                <!-- 12 بطاقة عقار -->
+                <div class="property-card" data-url="property-details.html">
+                    <div class="card-img">
+                        <img src="imgs/5.jpg" alt="شقة">
+                        <button class="fav-toggle"><i class="far fa-heart"></i></button>
+                        <span class="badge" style="position: absolute; top: 15px; right: 15px; background: #2F80ED; color: white; padding: 5px 15px; border-radius: 30px;">للبيع</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>شقة  في المنصوره</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i>  المنصوره</p>
+                        <p class="price">1,200,000 جنيه</p>
+                        <div class="features"><span>3 غرف</span><span>2 حمام</span><span>120 م²</span></div>
+                    </div>
+                </div>
+
+                <div class="property-card" data-url="property-details.html">
+                    <div class="card-img">
+                        <img src="imgs/-807-تصمیم-داخلي-صالونات-846-500.jpg" alt="">
+                        <button class="fav-toggle"><i class="far fa-heart"></i></button>
+                        <span class="badge" style="background: #56CCF2;">للإيجار</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>شقه مودرن في مجمع المحاكم</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> المنصوره </p>
+                        <p class="price">120,000 جنيه/سنوياً</p>
+                        <div class="features"><span>3 غرف</span><span>1 حمام</span><span>110 م²</span></div>
+                    </div>
+                </div>
+
+                  <div class="property-card" data-url="property-details.html">
+                    <div class="card-img">
+                        <img src="imgs/-اسقف_1615220922.jpg" alt="">
+                        <button class="fav-toggle"><i class="far fa-heart"></i></button>
+                        <span class="badge" style="background: #56CCF2;">للإيجار</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>شقه مودرن في شارع جيهان </h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> المنصوره </p>
+                        <p class="price">90,000 جنيه/سنوياً</p>
+                        <div class="features"><span>3 غرف</span><span>2 حمام</span><span>150 م²</span></div>
+                    </div>
+                </div>
+
+                <!-- أضف 10 بطاقات أخرى بنفس النمط -->
+            </div>
+
+            <!-- أزرار التنقل بين الصفحات -->
+            <div class="pagination" style="display: flex; justify-content: center; gap: 10px; margin-top: 50px;">
+                <button class="btn-outline" disabled>السابق</button>
+                <button class="btn-primary" style="padding: 8px 16px;">1</button>
+                <button class="btn-outline" style="padding: 8px 16px;">2</button>
+                <button class="btn-outline" style="padding: 8px 16px;">3</button>
+                <button class="btn-outline" style="padding: 8px 16px;">4</button>
+                <button class="btn-outline">التالي</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- نفس الفوتر من الصفحات السابقة -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
